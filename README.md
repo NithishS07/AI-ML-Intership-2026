@@ -1,44 +1,62 @@
-# AI & ML Internship – Week 1
+# Student Performance Data Analysis
 
-## Module 01: Introduction to AI & Python
+An intermediate Python data analysis mini project using Pandas, NumPy, and Matplotlib.
 
-**Internship:** Codomax Digital Solutions  
-**Role:** AI & ML Intern  
-**Duration:** Day 1 – Day 4
+## Project objectives
+- Load and explore a student marks dataset (CSV).
+- Identify and handle missing values.
+- Remove duplicate records.
+- Calculate student averages and pass/fail results.
+- Visualize results using bar, line, and pie charts.
 
-## Topics Covered
+## Tools and libraries
+- Python 3
+- Pandas
+- NumPy
+- Matplotlib
 
-- Introduction to Artificial Intelligence
-- Machine Learning and Deep Learning
-- Differences between AI, ML and DL
-- Real-world applications of AI
-- Introduction to Python
-- Variables and Data Types
-- Operators and Input/Output
-- Conditional Statements
-- For Loop and While Loop
-- Functions and Lists
+## Project structure
+```text
+Student-Performance-Data-Analysis/
+├── data/
+│   └── student_marks.csv
+├── outputs/
+├── student_performance_analysis.py
+├── requirements.txt
+└── README.md
+```
 
-## Python Practical Exercises
+## Setup
+Install the required libraries:
 
-1. Addition of two numbers
-2. Even or Odd number
-3. Largest of three numbers
-4. Printing numbers using loops
-5. Square of a number using functions
-6. Average of a list
-7. Factorial calculation
-8. Multiplication table
-9. Sum of numbers using while loop
+```bash
+python -m pip install -r requirements.txt
+```
 
-## Tools Used
+## Run
+From this project folder, run:
 
-- Python
-- Google Colab
+```bash
+python student_performance_analysis.py
+```
 
-## Learning Outcome
+On Windows, you can also use:
 
-Developed foundational knowledge of Artificial Intelligence, Machine Learning, and Python programming through beginner-level practical exercises.
+```bash
+py student_performance_analysis.py
+```
 
----
-**Week 1 completed – Continuing to Week 2!**
+The program prints the dataset exploration and analysis summary. It saves a cleaned CSV and three charts in the `outputs` folder.
+
+## Data cleaning
+- Removes duplicate student records.
+- Converts subject marks to numeric values.
+- Fills missing marks with the median for that subject.
+
+## Analysis and visualizations
+- Student average marks and top-performing student.
+- Subject-wise average marks.
+- Pass/fail distribution. A student fails if any subject mark is below 35.
+
+## Author
+Your Name
